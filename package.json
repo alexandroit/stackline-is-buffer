@@ -1,7 +1,7 @@
 {
   "name": "@stackline/is-buffer",
   "description": "Determine if an object is a Buffer",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "Feross Aboukhadijeh",
     "email": "feross@feross.org",
@@ -78,5 +78,8 @@
     "README.md",
     "readme.md"
   ],
-  "sideEffects": false
+  "sideEffects": false,
+  "overrides": {
+    "glob@>=7.0.0 <8.0.0": "14.0.9"
+  }
 }
